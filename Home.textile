@@ -1,0 +1,63 @@
+<div class="MuiPaper-root InBrowserProgrammingExercise__StyledPaper-n0r9hj-0 fjlUfr MuiPaper-elevation1 MuiPaper-rounded" style=""><div class="MuiPaper-root MuiCard-root ProgrammingExerciseCard__ProgrammingExerciseWrapper-t91a2f-9 iPNvCe MuiPaper-elevation1 MuiPaper-rounded" id="programming-exercise-grades-and-points"><div class="ProgrammingExerciseCard__Header-t91a2f-1 kCAKPq"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="pencil-alt" class="svg-inline--fa fa-pencil-alt fa-w-16 fa-2x ProgrammingExerciseCard__StyledIcon-t91a2f-10 krYjpC" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M497.9 142.1l-46.1 46.1c-4.7 4.7-12.3 4.7-17 0l-111-111c-4.7-4.7-4.7-12.3 0-17l46.1-46.1c18.7-18.7 49.1-18.7 67.9 0l60.1 60.1c18.8 18.7 18.8 49.1 0 67.9zM284.2 99.8L21.6 362.4.4 483.9c-2.9 16.4 11.4 30.6 27.8 27.8l121.5-21.3 262.6-262.6c4.7-4.7 4.7-12.3 0-17l-111-111c-4.8-4.7-12.4-4.7-17.1 0zM124.1 339.9c-5.5-5.5-5.5-14.3 0-19.8l154-154c5.5-5.5 14.3-5.5 19.8 0s5.5 14.3 0 19.8l-154 154c-5.5 5.5-14.3 5.5-19.8 0zM88 424h48v36.3l-64.5 11.3-31.1-31.1L51.7 376H88v48z"></path></svg><div class="ProgrammingExerciseCard__HeaderTitleContainer-t91a2f-3 tbYsI"><span class="ProgrammingExerciseCard__HeaderMuted-t91a2f-2 edDhCb">Programming exercise: </span><h3>Grades and points</h3></div><div class="ProgrammingExerciseCard__PointsWrapper-t91a2f-8 imVhLb">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="MuiPaper-root MuiPaper-elevation1 MuiPaper-rounded"><table class="MuiTable-root"><thead class="MuiTableHead-root"><tr class="MuiTableRow-root MuiTableRow-head"><th class="MuiTableCell-root MuiTableCell-head Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" role="columnheader" scope="col" style="text-align: center;">points</th><th class="MuiTableCell-root MuiTableCell-head Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" role="columnheader" scope="col" style="text-align: center;">grade</th></tr></thead><tbody class="MuiTableBody-root"><tr class="MuiTableRow-root"><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">&lt; 0</td><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">impossible!</td></tr><tr class="MuiTableRow-root"><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">0-49</td><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">fail</td></tr><tr class="MuiTableRow-root"><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">50-59</td><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">1</td></tr><tr class="MuiTableRow-root"><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">60-69</td><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">2</td></tr><tr class="MuiTableRow-root"><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">70-79</td><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">3</td></tr><tr class="MuiTableRow-root"><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">80-89</td><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">4</td></tr><tr class="MuiTableRow-root"><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">90-100</td><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">5</td></tr><tr class="MuiTableRow-root"><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">&gt; 100</td><td class="MuiTableCell-root MuiTableCell-body Table__StyledTableCell-sc-1s2xaqw-0 hhgCjW" style="text-align: center;">impossible!</td></tr></tbody></table></div>
+
+
+<pre><code>points = int(input("How many points [0-100]:"))
+score = points
+
+if score > 100:
+    print ("impossible!")
+
+elif score >= 90 and points <= 100:
+    print ("Grade: 5")
+elif score >= 80 and points <= 89 :
+       print ("Grade: 4")
+elif score >= 70 and points <= 79 :
+         print ("Grade: 3")
+elif score >= 60 and points <= 69 :
+         print ("Grade: 2")
+elif score >= 50 and points <= 59 :
+         print ("Grade: 1")
+elif score >= 0 and points <= 49 :
+         print ("fail")
+
+else :
+    print ("impossible!")
+</code></pre>
